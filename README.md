@@ -15,22 +15,24 @@ An AI-powered customer support platform that automates ticket classification, ge
 - **Analytics Dashboard** — Monitor ticket statistics and AI activity.
 - **Local AI Models** — Uses Ollama without requiring a paid OpenAI API.
 
+
 ## System Architecture
 
 ```mermaid
 flowchart TD
-    A[Customer] --> B[Frontend - HTML CSS JavaScript]
-    B --> C[FastAPI Backend]
-    C --> D[AI Ticket Classification]
-    C --> E[RAG Pipeline]
-    E --> F[Nomic Embeddings]
-    F --> G[ChromaDB Vector Search]
+    A["Customer"] --> B["Frontend"]
+    B --> C["FastAPI Backend"]
+    C --> D["AI Ticket Classification"]
+    C --> E["RAG Pipeline"]
+    E --> F["Nomic Embeddings"]
+    F --> G["ChromaDB Vector Search"]
     G --> E
-    E --> H[Ollama - Llama 3.2]
+    E --> H["Ollama - Llama 3.2"]
     D --> H
-    H --> I[AI Generated Reply]
-    I --> J[PostgreSQL]
+    H --> I["AI Generated Reply"]
+    I --> J["PostgreSQL"]
     J --> B
+```
 
 ## Technology Stack
 
