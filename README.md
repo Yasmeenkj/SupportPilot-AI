@@ -37,15 +37,13 @@ Built with locally hosted AI models through Ollama, SupportPilot AI provides an 
 
 <div align="center">
 
-<img src="./supportpilot-dashboard.png" width="100%" alt="SupportPilot AI Dashboard"/>
+<img src="https://github.com/Yasmeenkj/SupportPilot-AI/blob/main/support.png?raw=true" width="100%" alt="SupportPilot AI Dashboard"/>
 
 <br/>
 
 <sub>SupportPilot AI — Intelligent Customer Support Dashboard</sub>
 
 </div>
-
----
 
 ## ◈ Core Capabilities
 
